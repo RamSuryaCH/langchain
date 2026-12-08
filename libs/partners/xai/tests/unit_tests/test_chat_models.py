@@ -202,6 +202,20 @@ def test_no_reasoning_effort_leaves_extra_body_untouched() -> None:
     assert "reasoning_effort" not in payload
 
 
+def test_client_is_chat_completions_view_of_root_client() -> None:
+    llm = ChatXAI(model=MODEL_NAME, api_key=SecretStr("test-api-key"))
+
+    assert llm.client._client is llm.root_client
+    assert llm.async_client._client is llm.root_async_client
+
+
+def test_clients_share_one_httpx_client_per_mode() -> None:
+    llm = ChatXAI(model=MODEL_NAME, api_key=SecretStr("test-api-key"))
+
+    assert llm.client._client._client is llm.root_client._client
+    assert llm.async_client._client._client is llm.root_async_client._client
+
+
 def test_function_dict_to_message_function_message() -> None:
     content = json.dumps({"result": "Example #1"})
     name = "test_function"
