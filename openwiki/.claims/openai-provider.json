@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:14a7c7ad080443d52652f818ee438ba0351197313ee38b2e33ad3af94484d246",
+  "pageVersion": "sha256:ff7ccd168d1571d9e986572f2d5deabdff949f4da3268df4910f520c566fd728",
   "claims": [
     {
       "id": "claim_347664eb68464142b558791c7a95093f",
@@ -11,8 +11,8 @@
           "version": "repo-file-v1:sha256:5673ccbe8f53267c2027dd390051424928a6e1e744c2f8c8a418960a29dccf4d"
         },
         {
-          "resource": "repo://libs/partners/openai/langchain_openai/chat_models/base.py#L2904-L4266",
-          "version": "repo-lines-v1:sha256:901db9b3d42e1ae3aa800ce1bafcae7f0c09c3adeb52d26593fbbd4f50518469:eyJzZWxlY3RlZExpbmVDb3VudCI6MTM2NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDkwZGE4NzEzZTc1NWY1NTJkNWJiMzVmN2IyZjhlMDBlN2IwNDM2NWM3NmFiODJhNzQ0ZjBlNTk1ZTIwNjA2MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjNkZjJhY2YwNmU4YzNmMDNjNzEzNWM2ZThhYzVhOWNhNTQzMmFiZTA2YTc0YWNhMGZkZDlhNTNhMDA4Zjk4NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDFiZDhjNmEwMjAwNzc3OTEwNjNiZTUxNTIxZWM4MmI5ZWIwYzIxMWRiZmY1Y2I1ZGNmYTY5ODEyZTVmNzU3MSJ9"
+          "resource": "repo://libs/partners/openai/langchain_openai/chat_models/base.py#L3041-L4330",
+          "version": "repo-lines-v1:sha256:83eba0422be4989d539dcfc6f41df6b2c00ec87ee6229017099ff2953e727b84:eyJzZWxlY3RlZExpbmVDb3VudCI6MTI5MCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDkwZGE4NzEzZTc1NWY1NTJkNWJiMzVmN2IyZjhlMDBlN2IwNDM2NWM3NmFiODJhNzQ0ZjBlNTk1ZTIwNjA2MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzU0NzU1NTVlMmM1YWVjYTQ1NTY1NzE2YWQ2NjFiODc5YzFjYzg3NTI1NjEyMmZiMTQzMjc4Nzg1YjkxZjhiOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjNkZjJhY2YwNmU4YzNmMDNjNzEzNWM2ZThhYzVhOWNhNTQzMmFiZTA2YTc0YWNhMGZkZDlhNTNhMDA4Zjk4NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDM2N2ZhN2M0ZjlmOTZhY2Y5MTkyOGI1MmNjNjA0NjYxODAxODJhZDYzOThjMTk2YjYzY2I0NmQ3M2VjZDJkMyJ9"
         }
       ]
     },
@@ -41,8 +41,8 @@
       "statement": "ChatOpenAI.with_structured_output() supports three methods: 'function_calling' (tool-calling API, default), 'json_schema' (OpenAI Structured Output API for strict conformance), and 'json_mode' (JSON mode without strict schema validation).",
       "evidence": [
         {
-          "resource": "repo://libs/partners/openai/langchain_openai/chat_models/base.py#L2498-L2760",
-          "version": "repo-lines-v1:sha256:bf3fa20475fbffe5fc97eddda435c8c6c46429527ee66727b102ee01d5d62e57:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcwLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJiOTk3OTkzN2Q3ZGUxOTkyNzZjM2I3YzVkMTJkZWM2ODJhZTBmOTVjNTliZjA2OTlhNGI2OTRhZDg1ZWQxMTVhIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiZjc3ZTQ4NzBiM2UyMGQ3YTg4MDk2M2Y5NTc2NmIxYmJkOTc2YWIzNGU0OTE3Y2U4MzgyNGZjMTZjY2FlODBhIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI0ZTk3OWE3YzIxZjY0OWE3YWRhZTkyM2I0ZmJmYjQyZDY2N2FkMGU2MGMzOTgyMTU5MWM4MjY2YzFkYzVlNjUxIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlYWYzZTViMjlhNzMzZGY1OWNlNGFjYjM0MDdlZDYwZTUzMjllODgyNGU5NDdlZmRmZTI3MWVhMzI2OTlkZDdkIn0"
+          "resource": "repo://libs/partners/openai/langchain_openai/chat_models/base.py#L2730-L2905",
+          "version": "repo-lines-v1:sha256:52606c21edad3d5c451822ecb8f3b01b75b089f4569a10b1fdb93acff304aa66:eyJzZWxlY3RlZExpbmVDb3VudCI6MTc2LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJiOTk3OTkzN2Q3ZGUxOTkyNzZjM2I3YzVkMTJkZWM2ODJhZTBmOTVjNTliZjA2OTlhNGI2OTRhZDg1ZWQxMTVhIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMTU3NmZkOTgyNmM1OGY5YTBjYWQzMGE3NDcyMzczZGZiNTFmNmI0MDI0YzE4YzU5ZTBhOGYxYjNhMzkwZWNlIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI0ZTk3OWE3YzIxZjY0OWE3YWRhZTkyM2I0ZmJmYjQyZDY2N2FkMGU2MGMzOTgyMTU5MWM4MjY2YzFkYzVlNjUxIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI4OTNjOTQxNzcwZjkxNDg5OThiNGJiNWIwOWE3ZWY4ODNiNDMzYTY2Y2U4N2FmMDczYzJmMjkyMDAzNjg5MzIxIn0"
         }
       ]
     },
@@ -51,8 +51,8 @@
       "statement": "bind_tools() binds one or more tools to the model and accepts tool_choice parameter to specify 'auto', 'none', 'any'/'required', a tool name string, or a dict specifying which tool(s) to call. It also supports parallel_tool_calls, strict, and response_format parameters.",
       "evidence": [
         {
-          "resource": "repo://libs/partners/openai/langchain_openai/chat_models/base.py#L2413-L2505",
-          "version": "repo-lines-v1:sha256:0b67e5cd29a887dca1b5eb6a2843d497c2e7bf8cae5c7138a79814c6c0bdaadc:eyJzZWxlY3RlZExpbmVDb3VudCI6OTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxODU0YjA0NjkxN2UzYWIyYWQwMjllMGVlYWU3ZjkxZDBiZTNkNjkwMTRiYjYyN2FhZGRlZjJlNjlkMzg4MmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwNGY5OGI1OWQ1OTAyNWQxZjJhNjkxOTg5YzNiZDRkNjcwNjYwMThhMmE5NTZlY2NkMDU5OGQ1MTRhM2FmMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUwODgwMWNiODAwZTJmMjAzNzRkMzlhMTM3NmM4NTRkYmVhMjMwY2UwZDVhYzVkYjIwMGUxYWMyN2RiNmNhNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3MTc5MWQ1ZDUzZTJhZGZkYWEzMWYxYjQ3ODZmMTJkNjAxZGQyNTUzYWI5MGU2ZWJkY2I5ZjMzM2RhYTIyZGEifQ"
+          "resource": "repo://libs/partners/openai/langchain_openai/chat_models/base.py#L2618-L2728",
+          "version": "repo-lines-v1:sha256:720865bc0214195b321a56c0f01b67dc23115c4bd228836d5dcf0d12f451adfa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTExLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJmMTg1NGIwNDY5MTdlM2FiMmFkMDI5ZTBlZWFlN2Y5MWQwYmUzZDY5MDE0YmI2MjdhYWRkZWYyZTY5ZDM4ODJkIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxMjA4ZTliMjUzOTRiM2I0YWY1MDgyODIxYWE2MjM5MTgyZjRhMTdlYzc0MTFhOGY0MzZlNTEyYTY2ZmU0YWFjIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI1MDg4MDFjYjgwMGUyZjIwMzc0ZDM5YTEzNzZjODU0ZGJlYTIzMGNlMGQ1YWM1ZGIyMDBlMWFjMjdkYjZjYTc3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI1YTE0MTYxZjkzYTAyZjM1OWJkODA1ZmViNGI4OTZjNGYxMWVhYjRjNWY3ODQwNmZkY2Y5OTdjZWRjNjdjMmRiIn0"
         }
       ]
     },
@@ -61,8 +61,8 @@
       "statement": "tool_choice supports 'auto' (default), 'none' (prevent tool use), 'any'/'required'/True (force at least one call), a tool name string (force specific tool), WellKnownTools strings like 'file_search' and 'web_search' (built-in tools), and dict format for OpenAI's native tool choice specification.",
       "evidence": [
         {
-          "resource": "repo://libs/partners/openai/langchain_openai/chat_models/base.py#L2431-L2505",
-          "version": "repo-lines-v1:sha256:39f452897ff3245da75c8a971b81a90b13d7a0c0dbc67d254f7600f1f66ebf89:eyJzZWxlY3RlZExpbmVDb3VudCI6NzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1NmQ0YTcwMjM0ZTM3OTVmMDA3MWNiNTMzZDM1YzgwZjM0ZWYyODc4NDkxMjQ3YTY3Y2RjMTJlNGI5ZjA5OTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwNGY5OGI1OWQ1OTAyNWQxZjJhNjkxOTg5YzNiZDRkNjcwNjYwMThhMmE5NTZlY2NkMDU5OGQ1MTRhM2FmMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU0MzhjZjJiYTY3MTI0ZDQwNTk2ZjAxOTFiMmQxZDRkODA5OTI0NTMzZDFkZTU2Njk5NDk4YzY4NzhiZWU5OWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3MTc5MWQ1ZDUzZTJhZGZkYWEzMWYxYjQ3ODZmMTJkNjAxZGQyNTUzYWI5MGU2ZWJkY2I5ZjMzM2RhYTIyZGEifQ"
+          "resource": "repo://libs/partners/openai/langchain_openai/chat_models/base.py#L2638-L2713",
+          "version": "repo-lines-v1:sha256:33d1415c61e2dd0047e25a18da4acabe0f2d036c1a83b227cd5831febe8bb723:eyJzZWxlY3RlZExpbmVDb3VudCI6NzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3Y2MzMWNjNzE1MGY4ODRhOGVlZDc3ODlmNzA2NmFmNzIwMmIyMDU3MDc5YzE3Njc2OTlhNzJmYThmZTIyOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwNGY5OGI1OWQ1OTAyNWQxZjJhNjkxOTg5YzNiZDRkNjcwNjYwMThhMmE5NTZlY2NkMDU5OGQ1MTRhM2FmMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJkMGVlZjViYmQ2Yzg5NWVjNTcxZjg2OTJiYzZhNDM2N2JhNTI2M2RmYTBjMDNiMGY5OGE1NWM3NTYwMGZhNmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3MTc5MWQ1ZDUzZTJhZGZkYWEzMWYxYjQ3ODZmMTJkNjAxZGQyNTUzYWI5MGU2ZWJkY2I5ZjMzM2RhYTIyZGEifQ"
         }
       ]
     },
@@ -311,6 +311,6 @@
   ],
   "verification": {
     "by": "openwiki/0.5.0",
-    "at": "2026-12-07T08:19:44.984Z"
+    "at": "2026-12-08T08:16:29.462Z"
   }
 }

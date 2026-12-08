@@ -16,10 +16,10 @@ sources:
     resource: repo://libs/partners/openai/langchain_openai/decisions/base.py
   - id: openwiki-source-122b01e9aef52272c0a77739
     resource: repo://libs/partners/openai/langchain_openai/decisions/types.py
-generated: { by: "openwiki/0.5.0", at: "2026-11-13T08:16:35.902Z" }
+generated: { by: "openwiki/0.5.0", at: "2026-12-08T08:16:29.462Z" }
 verified:
   - by: openwiki/0.5.0
-    at: 2026-12-07T08:19:44.984Z
+    at: 2026-12-08T08:16:29.462Z
 ---
 
 ## Overview
@@ -465,7 +465,7 @@ while True:
 
 The `with_structured_output()` method constrains model outputs to a specific schema. Three methods are available:
 
-### Method: `'json_schema'` (Default)
+### Method: `'json_schema'`
 
 Uses OpenAI's [Structured Output API](https://platform.openai.com/docs/guides/structured-outputs). The model generates JSON strictly matching the schema.
 
@@ -494,7 +494,7 @@ result = structured.invoke("Tell me a joke")
 print(result)  # Pydantic instance if schema is BaseModel, else dict
 ```
 
-### Method: `'function_calling'`
+### Method: `'function_calling'` (Default)
 
 Uses OpenAI's [tool-calling API](https://platform.openai.com/docs/guides/function-calling). The model must call a specific tool with arguments matching the schema.
 
@@ -563,7 +563,7 @@ def with_structured_output(
   - `TypedDict`
   - OpenAI tool schema dict
 
-- **`method`**: Approach for constraining output. Defaults to `"json_schema"` for ChatOpenAI. Override incompatible methods:
+- **`method`**: Approach for constraining output. Defaults to `"function_calling"` for ChatOpenAI. Override incompatible methods:
   ```python
   # For older models, auto-downgrade json_schema to function_calling
   structured = model.with_structured_output(

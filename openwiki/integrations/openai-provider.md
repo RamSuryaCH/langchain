@@ -10,10 +10,10 @@ sources:
     resource: repo://libs/partners/openai/langchain_openai/decisions/base.py
   - id: openwiki-source-10ac362a71f3f17fa77d5216
     resource: repo://libs/partners/openai/tests/unit_tests/chat_models/test_refusal.py
-generated: { by: "openwiki/0.5.0", at: "2026-12-07T08:19:44.984Z" }
+generated: { by: "openwiki/0.5.0", at: "2026-12-08T08:16:29.462Z" }
 verified:
   - by: openwiki/0.5.0
-    at: 2026-12-07T08:19:44.984Z
+    at: 2026-12-08T08:16:29.462Z
 ---
 
 # OpenAI Provider Implementation
@@ -1000,7 +1000,6 @@ model = ChatOpenAI(
 OpenAI's prompt cache reduces costs for repeated prompts:
 
 ```python
-# Automatic caching (no config needed)
 response = model.invoke(messages)  # Cached on second invocation
 
 # Explicit cache key (for multi-tenant scenarios)
